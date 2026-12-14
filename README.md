@@ -1,6 +1,8 @@
 # UDCF Impact-Dynamics Profiler v3.5
 **A Framework for Material Separation Energetics**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172645.svg)](https://doi.org/10.5281/zenodo.25172645)
+
 This repository contains the reference implementation of the Unified Dimensionless Cutting Framework (UDCF). By calculating the **Dimensionless Index ($$\eta$$)**, this tool predicts the success or failure of severance events across biological, fibrous, and metallic regimes. One evaluation of the UDCF takes 8.9 ns (latency) on a laptop-class processor.
 
 ## Mathematical Foundation
