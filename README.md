@@ -2,7 +2,9 @@
 
 **A browser calculator for the separation index η of the Unified Dimensionless Cutting Framework (UDCF)**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172645.svg)](https://doi.org/10.5281/zenodo.25172645)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25796217.svg)](https://doi.org/10.5281/zenodo.25796217)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 <!-- After publishing v3.6 on Zenodo, replace the DOI above with the new v3.6 DOI (or with the concept DOI, which always points to the latest version). -->
 
