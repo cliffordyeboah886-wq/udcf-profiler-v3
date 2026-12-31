@@ -87,8 +87,8 @@ The arithmetic of one evaluation was timed in a separate C++ benchmark (Suppleme
 
 ## Related software
 
-- UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin: https://doi.org/10.5281/zenodo.24947743
-- UDCF Digital Twin v4.1 PRO: https://doi.org/10.5281/zenodo.24885545
+- UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6: https://doi.org/10.5281/zenodo.25839510
+- UDCF Digital Twin v4.2 PRO: https://doi.org/10.5281/zenodo.25797241
 
 ## Citation
 
