@@ -1,18 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "UDCF Profiler v3.6"
+title: "UDCF Profiler v3.6.1"
 abstract: "Single-file browser calculator for the separation index of the Unified Dimensionless Cutting Framework (UDCF): eta, normalised energy, necessary speed and critical speed, with presets from the manuscript."
-version: "3.6"
-date-released: 2026-12-31
-doi: https://doi.org/10.5281/zenodo.25796217
+version: "3.6.1"
+date-released: 2027-01-01
+doi:
 authors:
   - family-names: "Yeboah"
     given-names: "Clifford"
     orcid: "https://orcid.org/0009-0000-9001-2643"
     affiliation: "The Yeboah Institute, Mampong-Akuapem, Ghana"
 license: MIT
-repository-code: https://cliffordyeboah886-wq.github.io/udcf-profiler-v3/
+repository-code: https://github.com/cliffordyeboah886-wq/udcf-instrumented-pendulum-rig
 keywords:
   - separation index
   - dimensionless cutting framework
