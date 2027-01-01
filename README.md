@@ -1,12 +1,10 @@
-# UDCF Profiler v3.6
+# UDCF Profiler v3.6.1
 
 **A browser calculator for the separation index η of the Unified Dimensionless Cutting Framework (UDCF)**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25796217.svg)](https://doi.org/10.5281/zenodo.25796217)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--9001--2643-brightgreen)](https://orcid.org/0009-0000-9001-2643)
-[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172645.svg)](https://doi.org/10.5281/zenodo.25172645)
 
-<!-- After publishing v3.6 on Zenodo, replace the DOI above with the new v3.6 DOI (or with the concept DOI, which always points to the latest version). -->
+<!-- After publishing v3.6.1 on Zenodo, replace the DOI above with the new v3.6.1 DOI (or with the concept DOI, which always points to the latest version). -->
 
 The UDCF Profiler is a single HTML file that calculates the separation index η, the normalised energy Π_E, the necessary speed v_nec and the critical speed v_crit for one impact event. It is the reference calculator for the manuscript *"Unified Dimensionless Cutting Framework: A Reduced-Order Energy Criterion for Dynamic Material Separation and Real-Time Control"* (under submission). It reproduces the values of Tables 1 to 3 of that manuscript.
 
@@ -64,7 +62,7 @@ Choosing a preset only fills the input fields. Any value can be edited afterward
 
 ## Running the tool
 
-1. Download `UDCF_PROFILER_v3.6.html` and open it in a current web browser. No installation is needed.
+1. Download `UDCF_PROFILER_v3.6.1.html` and open it in a current web browser. No installation is needed.
 2. An internet connection is needed the first time, because the page loads Tailwind CSS 3.4.16, Chart.js 4.4.7, Lucide 0.469.0 and the Inter and JetBrains Mono fonts from public content-delivery networks. The versions are pinned, so the behaviour of the archived file does not change. The calculation itself runs locally in the browser, and no data are sent anywhere.
 
 ## Checking the tool
@@ -74,6 +72,12 @@ Version 3.6 was tested in a simulated browser against the workbook of the manusc
 ## Computational cost
 
 The arithmetic of one evaluation was timed in a separate C++ benchmark (Supplementary Information, Section S1): latency 8.9 ns (dependent chain) and throughput 1.7 ns (independent calls) on an Intel Core i7-5500U laptop processor. That measurement concerns the arithmetic only. It was not made in this browser tool, nor on embedded hardware.
+
+## Changes from v3.6
+
+- Labels that contain symbols are no longer upper-cased: the status badge now reads "Super-critical (η ≥ 1.16)" (version 3.6 showed "H"), and the labels for m, v, d, kY and the units (kg, m/s, m) keep their case.
+- The chart title no longer shows stray gaps around kY·Ein.
+- The chart point is now drawn in the right place when the page first opens (version 3.6 drew it at the origin until an input was changed).
 
 ## Changes from v3.5
 
@@ -87,8 +91,8 @@ The arithmetic of one evaluation was timed in a separate C++ benchmark (Suppleme
 
 ## Related software
 
-- UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin v3.6: https://doi.org/10.5281/zenodo.25839510
-- UDCF Digital Twin v4.2 PRO: https://doi.org/10.5281/zenodo.25797241
+- UDCF Instrumented Pendulum Cutting Rig (IPCR) Digital Twin: https://doi.org/10.5281/zenodo.24947743
+- UDCF Digital Twin v4.1 PRO: https://doi.org/10.5281/zenodo.24885545
 
 ## Citation
 
