@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UDCF PROFILER v3.6 | The Yeboah Institute</title>
+    <title>UDCF PROFILER v3.6.1 | The Yeboah Institute</title>
     <!-- Library versions are pinned so that the archived tool behaves the same in future. -->
     <script src="https://cdn.tailwindcss.com/3.4.16"></script>
     <script src="https://unpkg.com/lucide@0.469.0"></script>
@@ -47,7 +47,7 @@
                     <i data-lucide="microscope" class="text-white w-6 h-6"></i>
                 </div>
                 <div>
-                    <h1 class="text-xl font-black uppercase tracking-tighter">UDCF PROFILER <span class="text-blue-500">v3.6</span></h1>
+                    <h1 class="text-xl font-black uppercase tracking-tighter">UDCF PROFILER <span class="text-blue-500">v3.6.1</span></h1>
                     <p class="text-[8px] text-slate-500 font-bold tracking-[0.3em] uppercase">The Yeboah Institute Research Ghana</p>
                 </div>
             </div>
@@ -95,7 +95,7 @@
                     </div>
 
                     <div>
-                        <label class="text-[10px] font-black text-slate-500 uppercase mb-1 block">Mass (m)</label>
+                        <label class="text-[10px] font-black text-slate-500 keep-case mb-1 block">Mass (m)</label>
                         <div class="input-group">
                             <input type="number" id="mass" value="0.5" step="any" oninput="markCustom(); calculate()" class="flex-1 bg-slate-950 border border-slate-800 px-4 py-3 text-sm font-mono text-white outline-none">
                             <select id="massUnit" onchange="calculate()" class="unit-select">
@@ -106,7 +106,7 @@
                     </div>
 
                     <div>
-                        <label class="text-[10px] font-black text-slate-500 uppercase mb-1 block">Velocity (v)</label>
+                        <label class="text-[10px] font-black text-slate-500 keep-case mb-1 block">Velocity (v)</label>
                         <div class="input-group">
                             <input type="number" id="velocity" value="3.5" step="any" oninput="markCustom(); calculate()" class="flex-1 bg-slate-950 border border-slate-800 px-4 py-3 text-sm font-mono text-white outline-none">
                             <select id="velocityUnit" onchange="calculate()" class="unit-select">
@@ -117,7 +117,7 @@
                     </div>
 
                     <div>
-                        <label class="text-[10px] font-black text-slate-500 uppercase mb-1 block">Material thickness or cutting depth (d)</label>
+                        <label class="text-[10px] font-black text-slate-500 keep-case mb-1 block">Material thickness or cutting depth (d)</label>
                         <div class="input-group">
                             <input type="number" id="thickness" value="2.0" step="any" oninput="markCustom(); calculate()" class="flex-1 bg-slate-950 border border-slate-800 px-4 py-3 text-sm font-mono text-white outline-none">
                             <select id="thicknessUnit" onchange="calculate()" class="unit-select">
@@ -188,7 +188,7 @@
                 <div id="statusCard" class="md:col-span-2 rounded-[2.5rem] p-8 flex flex-col items-center justify-center border-2 transition-all duration-500 bg-slate-900 border-slate-800">
                     <span class="keep-case text-[11px] font-black tracking-[0.3em] text-slate-500 mb-2">SEPARATION INDEX (η)</span>
                     <div id="etaDisplay" class="text-7xl font-black tracking-tighter mb-6 text-white">0.0000</div>
-                    <div id="badge" class="flex items-center gap-3 px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-widest bg-slate-800 text-slate-400 text-center">
+                    <div id="badge" class="keep-case flex items-center gap-3 px-6 py-2 rounded-full text-[10px] font-black tracking-wider bg-slate-800 text-slate-400 text-center">
                         Initialising...
                     </div>
                     <p id="caveat" class="keep-case text-[10px] text-slate-500 mt-4 text-center leading-relaxed max-w-md"></p>
@@ -224,8 +224,8 @@
 
             <!-- RESEARCH GRAPH -->
             <div class="glass rounded-[2rem] p-8 border border-slate-800">
-                <h3 class="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-6 flex items-center gap-2">
-                    <i data-lucide="line-chart" class="w-4 h-4 text-blue-500"></i> Separation work (J) vs effective energy k<sub class="keep-case">Y</sub>·E<sub class="keep-case">in</sub> (J)
+                <h3 class="keep-case text-[10px] font-black tracking-normal text-slate-500 mb-6 flex items-center gap-2">
+                    <i data-lucide="line-chart" class="w-4 h-4 text-blue-500"></i> <span>Separation work (J) vs effective energy k<sub>Y</sub>·E<sub>in</sub> (J)</span>
                 </h3>
                 <div class="w-full h-64 bg-slate-950/50 rounded-2xl p-4">
                     <canvas id="researchChart"></canvas>
@@ -240,11 +240,11 @@
                 </h3>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-y-6 gap-x-4">
                     <div class="border-l border-slate-800 pl-4">
-                        <p class="text-[8px] font-black text-slate-500 uppercase">Mass (kg)</p>
+                        <p class="text-[8px] font-black text-slate-500 keep-case">Mass (kg)</p>
                         <p id="si-mass" class="text-sm mono text-white">0.000</p>
                     </div>
                     <div class="border-l border-slate-800 pl-4">
-                        <p class="text-[8px] font-black text-slate-500 uppercase">Velocity (m/s)</p>
+                        <p class="text-[8px] font-black text-slate-500 keep-case">Velocity (m/s)</p>
                         <p id="si-velocity" class="text-sm mono text-white">0.000</p>
                     </div>
                     <div class="border-l border-slate-800 pl-4">
@@ -252,7 +252,7 @@
                         <p id="si-ky" class="text-sm mono text-white">0.000</p>
                     </div>
                     <div class="border-l border-slate-800 pl-4">
-                        <p class="text-[8px] font-black text-slate-500 uppercase">Thickness d (m)</p>
+                        <p class="text-[8px] font-black text-slate-500 keep-case">Thickness d (m)</p>
                         <p id="si-thickness" class="text-sm mono text-white">0.000</p>
                     </div>
                     <div class="border-l border-slate-800 pl-4">
@@ -357,6 +357,7 @@
                 ] },
                 options: {
                     responsive: true, maintainAspectRatio: false,
+                    animation: false,   // avoids the first-draw animation leaving the point at the origin
                     scales: {
                         x: { min: 0, title: { display: true, text: 'Effective energy kY·Ein (J)', color: '#94a3b8', font: { size: 10, weight: 'bold' } },
                              grid: { color: 'rgba(30, 41, 59, 0.5)' }, ticks: { color: '#64748b', font: { size: 9 }, callback: (v) => Number(v).toExponential(1) } },
@@ -462,7 +463,7 @@
 
             const statusCard = $('statusCard'), badge = $('badge'), etaDisplay = $('etaDisplay');
             const base = 'md:col-span-2 rounded-[2.5rem] p-8 flex flex-col items-center justify-center border-2 transition-all duration-500 ';
-            const badgeBase = 'flex items-center gap-3 px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-widest text-center ';
+            const badgeBase = 'keep-case flex items-center gap-3 px-6 py-2 rounded-full text-[10px] font-black tracking-wider text-center ';
             let state;
             if (!(r.Ws > 0) || !(r.Ein > 0)) state = 'none';
             else if (r.PiE < 1) state = 'impossible';
@@ -496,7 +497,7 @@
 
         function downloadReport() {
             const g = (id) => $(id).innerText;
-            const report = `UDCF PROFILER REPORT v3.6\n` +
+            const report = `UDCF PROFILER REPORT v3.6.1\n` +
                 `Timestamp: ${new Date().toLocaleString()}\n` +
                 `---------------------------------------\n` +
                 `Systemic Energy Recovery Factor (kY): ${$('ky').value}\n` +
@@ -523,7 +524,7 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.download = `Yeboah_Research_Report_v3.6_${Date.now()}.txt`;
+            link.download = `Yeboah_Research_Report_v3.6.1_${Date.now()}.txt`;
             link.click();
         }
 
