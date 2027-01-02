@@ -5,7 +5,7 @@ title: "UDCF Profiler v3.6.1"
 abstract: "Single-file browser calculator for the separation index of the Unified Dimensionless Cutting Framework (UDCF): eta, normalised energy, necessary speed and critical speed, with presets from the manuscript."
 version: "3.6.1"
 date-released: 2027-01-02
-doi:
+doi: https://doi.org/10.5281/zenodo.25884173
 authors:
   - family-names: "Yeboah"
     given-names: "Clifford"
